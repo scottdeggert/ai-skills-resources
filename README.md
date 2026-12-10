@@ -65,6 +65,7 @@ All from the same repo, [wondelai/skills](https://github.com/wondelai/skills), w
 | [GBrain enrich](https://github.com/garrytan/gbrain/tree/master/skills/enrich) | Builds and updates person and company pages with a timeline and cross-links. |
 | [GBrain meeting-ingestion](https://github.com/garrytan/gbrain/tree/master/skills/meeting-ingestion) | Turns meeting transcripts from any recorder into brain pages. |
 | [GBrain draft-in-voice](https://github.com/garrytan/gbrain/tree/master/skills/draft-in-voice) | Ghostwrites posts and emails in a specific person's voice from a validated voice profile. |
+| [rea](https://github.com/morluto/rea) | Reverse engineering toolkit for agents, from how an app behaves down to native binaries. |
 
 ## Research
 
