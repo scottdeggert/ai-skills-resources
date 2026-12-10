@@ -2,7 +2,7 @@
 
 These are the agent skills I actually use, bookmarked in one place so I can find them again. Every entry links back to the original repo and the people who made it. I don't own any of this, I just keep a list.
 
-I run a lot of this through Grok Bot and Grok Build (formerly Cursor), but most of these skills are plain SKILL.md folders that work in other agents too. Check each repo's license before you use anything in a project.
+I run a lot of this through Grok Bot with Grok Build (formerly Cursor) and Claude Code, but most of these skills are plain SKILL.md folders that work in other agents too. Check each repo's license before you use anything in a project.
 
 This is a working list. I'll add to it as I find more.
 
