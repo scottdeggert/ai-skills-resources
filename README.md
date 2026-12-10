@@ -13,6 +13,7 @@ Inspired by [Dennis's AI design resource list](https://github.com/whatisdennis/a
 - [Design and taste](#design-and-taste)
 - [Coding workflow](#coding-workflow)
 - [Messaging, positioning and pricing](#messaging-positioning-and-pricing)
+- [AI memory and tooling](#ai-memory-and-tooling)
 - [Research](#research)
 - [Video](#video)
 - [Platform skills](#platform-skills)
@@ -28,6 +29,9 @@ Inspired by [Dennis's AI design resource list](https://github.com/whatisdennis/a
 | [microinteractions](https://github.com/wondelai/skills/tree/main/microinteractions) | Specs for the small moments: buttons, toggles, validation, loading and undo. |
 | [design-everyday-things](https://github.com/wondelai/skills/tree/main/design-everyday-things) | Explains why a control or screen confuses people, using Don Norman's principles. |
 | [gstack design review](https://github.com/garrytan/gstack) | Garry Tan's design review and plan review skills. I adapted these for my own bots. |
+| [Google DESIGN.md](https://github.com/google-labs-code/design.md) | Google Labs' open format for describing a visual identity to coding agents, tokens plus the reasoning behind them. |
+| [Stitch design-md skill](https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/design-md) | Google Labs' Stitch skill that analyzes a design and writes a DESIGN.md for it. |
+| [Taste skill (my fork)](https://github.com/scottdeggert/taste-skill) | My fork of [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill), which gives your AI good taste and stops generic slop. |
 
 ## Coding workflow
 
@@ -48,6 +52,19 @@ All from the same repo, [wondelai/skills](https://github.com/wondelai/skills), w
 | [obviously-awesome](https://github.com/wondelai/skills/tree/main/obviously-awesome) | April Dunford's positioning method. |
 | [made-to-stick](https://github.com/wondelai/skills/tree/main/made-to-stick) | A checklist for messages people remember. |
 | [monetizing-innovation](https://github.com/wondelai/skills/tree/main/monetizing-innovation) | Pricing based on what buyers will actually pay. |
+| [AI marketing skills (my fork)](https://github.com/scottdeggert/ai-marketing-skills) | My fork of [ericosiu/ai-marketing-skills](https://github.com/ericosiu/ai-marketing-skills): growth experiments, sales pipeline, content ops, outbound, SEO and more. |
+
+## AI memory and tooling
+
+| Resource | What it does |
+| --- | --- |
+| [GBrain](https://github.com/garrytan/gbrain) | Garry Tan's shared, cited memory for AI agents, stored as plain Markdown and reachable over MCP or the CLI. |
+| [GBrain briefing](https://github.com/garrytan/gbrain/tree/master/skills/briefing) | Compiles a daily briefing with meeting context and active deals, with citations. |
+| [GBrain capture](https://github.com/garrytan/gbrain/tree/master/skills/capture) | Saves any thought or content into the brain with one command. |
+| [GBrain query](https://github.com/garrytan/gbrain/tree/master/skills/query) | Answers questions from the brain and cites where each answer came from. |
+| [GBrain enrich](https://github.com/garrytan/gbrain/tree/master/skills/enrich) | Builds and updates person and company pages with a timeline and cross-links. |
+| [GBrain meeting-ingestion](https://github.com/garrytan/gbrain/tree/master/skills/meeting-ingestion) | Turns meeting transcripts from any recorder into brain pages. |
+| [GBrain draft-in-voice](https://github.com/garrytan/gbrain/tree/master/skills/draft-in-voice) | Ghostwrites posts and emails in a specific person's voice from a validated voice profile. |
 
 ## Research
 
