@@ -32,6 +32,7 @@ Inspired by [Dennis's AI design resource list](https://github.com/whatisdennis/a
 | [Google DESIGN.md](https://github.com/google-labs-code/design.md) | Google Labs' open format for describing a visual identity to coding agents, tokens plus the reasoning behind them. |
 | [Stitch design-md skill](https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/design-md) | Google Labs' Stitch skill that analyzes a design and writes a DESIGN.md for it. |
 | [Taste skill (my fork)](https://github.com/scottdeggert/taste-skill) | My fork of [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill), which gives your AI good taste and stops generic slop. |
+| [diagram-design](https://github.com/cathrynlavery/diagram-design) | Cathryn Lavery's skill for drawing 54 types of editorial diagrams as self-contained HTML + SVG files in your brand, with no shadows. |
 
 ## Coding workflow
 
