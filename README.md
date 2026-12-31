@@ -33,6 +33,11 @@ Inspired by [Dennis's AI design resource list](https://github.com/whatisdennis/a
 | [Stitch design-md skill](https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/design-md) | Google Labs' Stitch skill that analyzes a design and writes a DESIGN.md for it. |
 | [Taste skill (my fork)](https://github.com/scottdeggert/taste-skill) | My fork of [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill), which gives your AI good taste and stops generic slop. |
 | [diagram-design](https://github.com/cathrynlavery/diagram-design) | Cathryn Lavery's skill for drawing 54 types of editorial diagrams as self-contained HTML + SVG files in your brand, with no shadows. |
+| [unslop-anything](https://github.com/erkamyaman/unslop-anything) | Finds and fixes AI-looking UI and UX so the product feels intentional, not generic. From the December 2026 Skill Leaderboard. |
+| [apple-design-skill](https://github.com/dickwu/apple-design-skill) | Reviews UI and UX against Apple's Human Interface Guidelines on cross-platform stacks. From the December 2026 Skill Leaderboard. |
+| [antialgorithm](https://github.com/mankidev/antialgorithm) | Pushes past the model's average first idea for names, copy, logos and other creative work. From the December 2026 Skill Leaderboard. |
+| [papercraft](https://github.com/xikhar/papercraft) | Interactive pop-up book scenes, games and pages in a handcrafted papercraft look. From the December 2026 Skill Leaderboard. |
+| [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Turns prompts into 2D game art: characters, moves, maps and playable browser games. From the December 2026 Skill Leaderboard. |
 
 ## Coding workflow
 
@@ -41,6 +46,8 @@ Inspired by [Dennis's AI design resource list](https://github.com/whatisdennis/a
 | [pstack](https://github.com/cursor/plugins/tree/main/pstack) | Lauren Tan's (poteto) skills for rigorous AI-assisted engineering. Start with poteto-mode. |
 | [pstack standalone mirror](https://github.com/backnotprop/pstack) | Community mirror of pstack for Claude Code, Codex and other agents, installable with `npx skills add`. |
 | [gstack](https://github.com/garrytan/gstack) | Garry Tan's setup for shipping agent-written code you can trust: review, QA and PRs that carry evidence. |
+| [icm-architect](https://github.com/RinDig/icm-architect) | Turns a process, idea or problem into an ICM workspace: folder structure as agent architecture. From the December 2026 Skill Leaderboard. |
+| [100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | Builds and tests features in small steps toward production-ready code. From the December 2026 Skill Leaderboard. |
 
 ## Messaging, positioning and pricing
 
@@ -81,6 +88,9 @@ All from the same repo, [wondelai/skills](https://github.com/wondelai/skills), w
 | [HyperFrames](https://github.com/heygen-com/hyperframes) | HeyGen's open-source video tool. Write HTML, render MP4. |
 | [rea-video](https://github.com/JuneYaooo/rea-video) | Reverse-engineers a reference video shot by shot and tells you how to remake it. |
 | [Remotion skills](https://github.com/remotion-dev/skills) | Agent skills for making videos with React and Remotion. |
+| [cinetic](https://github.com/Leonxlnx/cinetic) | Cinematic launch films and motion design from code, directed by your agent. From the December 2026 Skill Leaderboard. |
+| [claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | Sixteen animation styles for reels and short video, no footage required. From the December 2026 Skill Leaderboard. |
+| [blender-skills](https://github.com/EL4CTEO/blender-skills) | 3D modeling and animation in Blender for agent-driven workflows. From the December 2026 Skill Leaderboard. |
 
 ## Platform skills
 
